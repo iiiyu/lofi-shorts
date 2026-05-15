@@ -1,7 +1,7 @@
 import path from 'node:path';
 
 // Where to install Whisper.cpp to
-export const WHISPER_PATH = path.join(process.cwd(), 'whisper.cpp');
+export const WHISPER_PATH = path.join('/Users/ewan/Developer/Github', 'whisper.cpp');
 
 // The version of Whisper.cpp to install
 export const WHISPER_VERSION = '1.5.5';
@@ -24,4 +24,4 @@ export const WHISPER_VERSION = '1.5.5';
 /**
  * @type {import('@remotion/install-whisper-cpp').WhisperModel}
  */
-export const WHISPER_MODEL = 'medium.en';
+export const WHISPER_MODEL = 'medium';

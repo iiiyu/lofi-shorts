@@ -1,0 +1,120 @@
+{
+  "systeminfo": "AVX = 0 | AVX2 = 0 | AVX512 = 0 | FMA = 0 | NEON = 1 | ARM_FMA = 1 | METAL = 1 | F16C = 0 | FP16_VA = 1 | WASM_SIMD = 0 | BLAS = 1 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | CUDA = 0 | COREML = 0 | OPENVINO = 0",
+  "model": {
+    "type": "base",
+    "multilingual": false,
+    "vocab": 51864,
+    "audio": {
+      "ctx": 1500,
+      "state": 512,
+      "head": 8,
+      "layer": 6
+    },
+    "text": {
+      "ctx": 448,
+      "state": 512,
+      "head": 8,
+      "layer": 6
+    },
+    "mels": 80,
+    "ftype": 1
+  },
+  "params": {
+    "model": "/Users/ewan/Developer/Github/whisper.cpp/ggml-base.en.bin",
+    "language": "en",
+    "translate": false
+  },
+  "result": {
+    "language": "en"
+  },
+  "transcription": [
+    {
+      "text": "Using",
+      "startInSeconds": 0.28
+    },
+    {
+      "text": "a emotions",
+      "startInSeconds": 0.4
+    },
+    {
+      "text": "TikTok",
+      "startInSeconds": 1.06
+    },
+    {
+      "text": "template,",
+      "startInSeconds": 1.72
+    },
+    {
+      "text": "you can",
+      "startInSeconds": 2
+    },
+    {
+      "text": "create",
+      "startInSeconds": 2.52
+    },
+    {
+      "text": "engaging",
+      "startInSeconds": 3.44
+    },
+    {
+      "text": "reels",
+      "startInSeconds": 4
+    },
+    {
+      "text": "and",
+      "startInSeconds": 4.5
+    },
+    {
+      "text": "TikToks",
+      "startInSeconds": 4.74
+    },
+    {
+      "text": "by transcribing",
+      "startInSeconds": 5.82
+    },
+    {
+      "text": "your",
+      "startInSeconds": 6.86
+    },
+    {
+      "text": "audio",
+      "startInSeconds": 7.32
+    },
+    {
+      "text": "using",
+      "startInSeconds": 7.8
+    },
+    {
+      "text": "whisper",
+      "startInSeconds": 8.14
+    },
+    {
+      "text": "CPP",
+      "startInSeconds": 8.6
+    },
+    {
+      "text": "and",
+      "startInSeconds": 9.68
+    },
+    {
+      "text": "animating",
+      "startInSeconds": 9.98
+    },
+    {
+      "text": "your",
+      "startInSeconds": 10.54
+    },
+    {
+      "text": "captions",
+      "startInSeconds": 10.84
+    },
+    {
+      "text": "with",
+      "startInSeconds": 11.44
+    },
+    {
+      "text": "React.",
+      "startInSeconds": 11.7
+    }
+  ]
+}

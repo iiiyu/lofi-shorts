@@ -13,9 +13,10 @@ import {
 } from 'remotion';
 import {z} from 'zod';
 import Subtitle from './Subtitle';
-import {getVideoMetadata} from '@remotion/media-utils';
+// import {getVideoMetadata} from '@remotion/media-utils';
 import {loadFont} from '../load-font';
 import {NoCaptionFile} from './NoCaptionFile';
+import {NoiseComp} from '../Noise/NoiseComp';
 
 export type SubtitleProp = {
 	startInSeconds: number;
@@ -30,11 +31,11 @@ export const calculateCaptionedVideoMetadata: CalculateMetadataFunction<
 	z.infer<typeof captionedVideoSchema>
 > = async ({props}) => {
 	const fps = 30;
-	const metadata = await getVideoMetadata(props.src);
+	// const metadata = await getVideoMetadata(props.src);
 
 	return {
 		fps,
-		durationInFrames: Math.floor(metadata.durationInSeconds * fps),
+		durationInFrames: 60 * fps, //Math.floor(metadata.durationInSeconds * fps),
 	};
 };
 
@@ -84,14 +85,15 @@ export const CaptionedVideo: React.FC<{
 	}, [fetchSubtitles, src, subtitlesFile]);
 
 	return (
-		<AbsoluteFill style={{backgroundColor: 'white'}}>
+		<AbsoluteFill className="bg-black items-center justify-center">
+			<NoiseComp speed={0.025} circleRadius={20} maxOffset={30}></NoiseComp>
 			<AbsoluteFill>
-				<OffthreadVideo
+				{/* <OffthreadVideo
 					style={{
 						objectFit: 'cover',
 					}}
 					src={src}
-				/>
+				/> */}
 			</AbsoluteFill>
 			{subtitles.map((subtitle, index) => {
 				const nextSubtitle = subtitles[index + 1] ?? null;

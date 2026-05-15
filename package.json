@@ -1,15 +1,16 @@
 {
   "name": "lofi-shorts",
   "version": "1.0.0",
-  "description": "A Remotion template for TikTok-style captions",
+  "description": "Lofi Short",
   "repository": {},
   "license": "UNLICENSED",
   "dependencies": {
-    "@remotion/cli": "4.0.142",
-    "@remotion/zod-types": "4.0.142",
     "@remotion/animation-utils": "4.0.142",
+    "@remotion/cli": "4.0.142",
     "@remotion/layout-utils": "4.0.142",
     "@remotion/media-utils": "4.0.142",
+    "@remotion/noise": "^4.0.142",
+    "@remotion/zod-types": "4.0.142",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "remotion": "4.0.142",
@@ -22,7 +23,8 @@
     "@types/web": "^0.0.86",
     "eslint": "^8.43.0",
     "prettier": "^3.2.5",
-    "typescript": "^4.9.4"
+    "typescript": "^4.9.4",
+    "@remotion/tailwind": "4.0.142"
   },
   "scripts": {
     "start": "remotion studio",

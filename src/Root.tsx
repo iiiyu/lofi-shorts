@@ -4,6 +4,7 @@ import {
 	calculateCaptionedVideoMetadata,
 	captionedVideoSchema,
 } from './CaptionedVideo';
+import './style.css';
 
 // Each <Composition> is an entry in the sidebar!
 
